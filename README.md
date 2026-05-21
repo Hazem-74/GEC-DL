@@ -32,31 +32,6 @@ architectures of increasing complexity for the Grammar Error Correction task:
 
 
 
-## Repository Structure
-gec-deep-learning/
-│
-├── notebooks/
-│   ├── gec-project-5m-transf.ipynb      # BoW baseline + T5-small fine-tuning
-│   └── gec-project-5m-lstm.ipynb        # LSTM without and with attention
-│
-├── report/
-│   ├── report.tex                        # Full LaTeX report
-│   └── figures/                          # Exported plots from notebooks
-│       ├── bow_confusion_matrix.png
-│       ├── lstm_noatt_loss.png
-│       ├── lstm_noatt_acc.png
-│       ├── lstm_att_loss.png
-│       ├── lstm_att_acc.png
-│       ├── lstm_comparison.png
-│       ├── t5_loss.png
-│       ├── bleu_bar.png
-│       ├── lstm_bleu_tf1.png
-│       └── noise_bar.png
-│
-└── README.md
-
-
-
 ## Models
 
 ### 1. Bag-of-Words + Logistic Regression
